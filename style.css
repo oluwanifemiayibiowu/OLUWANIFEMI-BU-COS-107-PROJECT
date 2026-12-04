@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+    margin: 0;
+}
+header {
+    background: #23445c;
+    color: white;
+    padding: 18px;
+    text-align: center;
+}
+nav {
+    background: #dce7ee;
+    text-align: center;
+    padding: 12px;
+}
+nav a {
+    color: #23445c;
+    text-decoration: none;
+    margin: 8px;
+}
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 15px;
+}
+section {
+    background: white;
+    padding: 18px;
+    margin: 15px 0;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+}
+input, select, textarea {
+    padding: 7px;
+    margin: 5px 0;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #666;
+}
